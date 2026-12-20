@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OrbitBoost | Discord Server Boosts, Nitro, Panel & Decorations</title>
+  <meta name="description" content="OrbitBoost combines instant automated Discord server boosts, Nitro, avatar decorations, aged accounts, and reseller boost panels with 24/7 support." />
+  <meta name="theme-color" content="#08060d" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="mouseGlow" class="ob-mouse-glow" aria-hidden="true"></div>
+  <div class="ob-bg-grid" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="ob-nav">
+    <div class="ob-nav-inner">
+      <a href="#top" class="ob-brand">
+        <img src="assets/logo.png" alt="OrbitBoost Logo" />
+        <span>Orbit<em>Boost</em></span>
+      </a>
+
+      <span class="ob-nav-divider" aria-hidden="true"></span>
+
+      <nav class="ob-nav-links" aria-label="Primary">
+        <a href="#reseller">Features</a>
+        <a href="#products">Products</a>
+        <a href="#faq">FAQ</a>
+        <a href="#calculator">Scanner</a>
+        <div class="ob-nav-dropdown">
+          <button type="button" class="ob-nav-dropdown-trigger">
+            <span>Guides</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="ob-nav-dropdown-menu">
+            <a href="#how-it-works">How It Works</a>
+            <a href="#reseller">Boost Panel</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="privacy.html">Privacy Policy</a>
+          </div>
+        </div>
+      </nav>
+
+      <span class="ob-nav-divider" aria-hidden="true"></span>
+
+      <div class="ob-nav-actions">
+        <button id="openCartBtn" class="ob-cart-btn" type="button" aria-label="Open cart">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span id="cartCount" class="ob-cart-count">0</span>
+        </button>
+        <a href="#support" class="ob-discord-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+          <span>Discord</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="ob-hero">
+      <div class="ob-hero-orb ob-hero-orb--1" aria-hidden="true"></div>
+      <div class="ob-hero-orb ob-hero-orb--2" aria-hidden="true"></div>
+
+      <div class="ob-container">
+        <a href="#products" class="ob-hero-badge">
+          <span class="ob-badge-check" aria-hidden="true">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </span>
+          <span>Trusted by <strong>100+</strong> Server Owners</span>
+          <span class="ob-badge-arrow" aria-hidden="true">→</span>
+        </a>
+
+        <h1>Boost your Discord server <span class="grad">into orbit</span></h1>
+        <p class="ob-hero-desc">
+          Instant Discord Server Boosts, affordable Nitro, avatar decorations, aged accounts, and automated reseller panels. Built for reliability, backed by 24/7 human support.
+        </p>
+
+        <div class="ob-hero-ctas">
+          <a href="#products" class="ob-btn-primary">Browse Products</a>
+          <a href="#calculator" class="ob-btn-secondary">Boost Calculator</a>
+        </div>
+
+        <ul class="ob-hero-checks">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Instant Automated Delivery
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Stripe &amp; Crypto Checkout
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            100% Safe &amp; Warranty Covered
+          </li>
+        </ul>
+
+        <div class="ob-payment-strip">
+          <span>Accepted</span>
+          <img src="assets/payment/Visa.png" alt="Visa" />
+          <img src="assets/payment/Mastercard.png" alt="Mastercard" />
+          <img src="assets/payment/Amex.png" alt="Amex" />
+          <img src="assets/payment/ApplePay.png" alt="Apple Pay" />
+          <img src="assets/payment/GooglePay.png" alt="Google Pay" />
+          <img src="assets/payment/CashApp.png" alt="CashApp" />
+          <img src="assets/payment/Bitcoin.png" alt="Bitcoin" />
+          <img src="assets/payment/ltc.webp" alt="Litecoin" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About + Live Feed -->
+    <section class="ob-section" style="padding-top: 2rem;">
+      <div class="ob-container">
+        <div class="ob-about-grid">
+          <div>
+            <span class="ob-tag">About OrbitBoost</span>
+            <h2 class="ob-title">Premium Discord services, built different.</h2>
+            <p class="ob-lead">
+              OrbitBoost unifies high-speed automated boosting infrastructure with wholesale pricing on Nitro, decorations, members, and reseller panels—without inflated retail markups.
+            </p>
+            <div class="ob-stats-row">
+              <div>
+                <span class="ob-stat-num">15,000+</span>
+                <span class="ob-stat-label">Orders Delivered</span>
+              </div>
+              <div>
+                <span class="ob-stat-num">99.9%</span>
+                <span class="ob-stat-label">Satisfaction Rate</span>
+              </div>
+              <div>
+                <span class="ob-stat-num">&lt; 5 min</span>
+                <span class="ob-stat-label">Support Reply</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="ob-discord-win">
+            <div class="ob-discord-chrome">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span style="margin-left: 0.4rem;"># live-deliveries</span>
+            </div>
+            <div id="discordFeed" class="ob-discord-body"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Boost Calculator / Level Scanner -->
+    <section id="calculator" class="ob-section">
+      <div class="ob-container">
+        <div class="ob-section-head">
+          <span class="ob-tag">Boost Configurator</span>
+          <h2 class="ob-title">Calculate your server level</h2>
+          <p class="ob-lead">Pick your boost count and duration to preview unlocked Discord perks and instant pricing.</p>
+        </div>
+
+        <div class="ob-calc-box">
+          <div class="ob-calc-grid">
+            <div>
+              <div class="ob-duration-toggle">
+                <button type="button" class="ob-duration-btn active" data-dur="1m">1 Month</button>
+                <button type="button" class="ob-duration-btn" data-dur="3m">3 Months</button>
+              </div>
+
+              <div class="ob-boost-presets">
+                <button type="button" class="ob-preset-btn" data-boosts="2">2x<small>Lvl 1</small></button>
+                <button type="button" class="ob-preset-btn" data-boosts="4">4x<small>Lvl 1+</small></button>
+                <button type="button" class="ob-preset-btn" data-boosts="7">7x<small>Lvl 2</small></button>
+                <button type="button" class="ob-preset-btn active" data-boosts="14">14x<small>Lvl 3</small></button>
+                <button type="button" class="ob-preset-btn" data-boosts="28">28x<small>Max</small></button>
+              </div>
+
+              <ul id="calcPerks" class="ob-calc-perks"></ul>
+            </div>
+
+            <div class="ob-calc-summary">
+              <span id="calcLevelPill" class="ob-level-pill">Level 3 Unlocked</span>
+              <div id="calcPrice" class="ob-calc-price">$9.99</div>
+              <div id="calcSub" class="ob-calc-sub">14x Server Boosts • 1 Month • Instant Delivery</div>
+              <button id="calcAddBtn" type="button" class="ob-btn-primary" style="width:100%;justify-content:center;">
+                Add Boost Pack to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Catalog -->
+    <section id="products" class="ob-section">
+      <div class="ob-container">
+        <div class="ob-section-head">
+          <span class="ob-tag">Storefront</span>
+          <h2 class="ob-title">All OrbitBoost Products</h2>
+          <p class="ob-lead">Browse by category—every service is tested, automated, and backed by full replacement warranty.</p>
+        </div>
+
+        <div class="ob-filter-bar">
+          <button type="button" class="ob-filter-btn active" data-filter="all">All Products</button>
+          <button type="button" class="ob-filter-btn" data-filter="boosts">Server Boosts</button>
+          <button type="button" class="ob-filter-btn" data-filter="nitro">Discord Nitro</button>
+          <button type="button" class="ob-filter-btn" data-filter="decorations">Decorations</button>
+          <button type="button" class="ob-filter-btn" data-filter="members">Members</button>
+          <button type="button" class="ob-filter-btn" data-filter="accounts">Accounts</button>
+          <button type="button" class="ob-filter-btn" data-filter="panel">Boost Panel</button>
+          <button type="button" class="ob-filter-btn" data-filter="reactions">Reactions</button>
+        </div>
+
+        <div id="productsGrid" class="ob-products-grid"></div>
+      </div>
+    </section>
+
+    <!-- Reseller & Boost Panel Plans -->
+    <section id="reseller" class="ob-section">
+      <div class="ob-container">
+        <div class="ob-section-head">
+          <span class="ob-tag">Boost Panel &amp; Resellers</span>
+          <h2 class="ob-title">Scale your own boosting store</h2>
+          <p class="ob-lead">Automated Boost Bot, API endpoints, and wholesale token rates for resellers and agencies.</p>
+        </div>
+
+        <div class="ob-plans-grid">
+          <div class="ob-plan">
+            <h3>Starter Panel</h3>
+            <div class="ob-plan-price">$15.00 <span>/ month</span></div>
+            <ul>
+              <li>Self-serve web dashboard</li>
+              <li>Automated invite-link boosting</li>
+              <li>Up to 20% off retail rates</li>
+              <li>24/7 Discord ticket support</li>
+            </ul>
+            <button type="button" class="ob-btn-secondary" style="justify-content:center;" onclick="addPlanToCart('Starter Boost Panel (1M)', 15.00)">Select Starter</button>
+          </div>
+
+          <div class="ob-plan featured">
+            <span class="ob-tag" style="width:fit-content;">Most Popular</span>
+            <h3>Pro Reseller</h3>
+            <div class="ob-plan-price">$25.00 <span>/ month</span></div>
+            <ul>
+              <li>Full REST API &amp; Discord Boost Bot</li>
+              <li>White-label order delivery</li>
+              <li>Wholesale boost &amp; Nitro pricing</li>
+              <li>Priority queue &amp; auto-restock alerts</li>
+            </ul>
+            <button type="button" class="ob-btn-primary" style="justify-content:center;" onclick="addPlanToCart('Pro Reseller Panel (1M)', 25.00)">Select Pro</button>
+          </div>
+
+          <div class="ob-plan">
+            <h3>Lifetime Panel</h3>
+            <div class="ob-plan-price">$89.00 <span>/ one-time</span></div>
+            <ul>
+              <li>Permanent panel &amp; API access</li>
+              <li>Lowest wholesale tier unlocked</li>
+              <li>Custom Discord bot branding</li>
+              <li>Dedicated VIP account manager</li>
+            </ul>
+            <button type="button" class="ob-btn-secondary" style="justify-content:center;" onclick="addPlanToCart('Lifetime Boost Panel', 89.00)">Select Lifetime</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Us (ProBoost 6-card Bento) -->
+    <section class="ob-section JC-ChooseUs">
+      <div class="ob-container">
+        <div class="ob-section-head">
+          <span class="ob-tag">Why us</span>
+          <h2 class="JC-ChooseUs-title">Built for Discord, built for you</h2>
+          <p class="JC-ChooseUs-slogan">Everything you need. Fair prices, instant delivery, and support that doesn't ghost you.</p>
+        </div>
+
+        <div class="JC-ChooseUs-grid">
+          <!-- 1. Affordable -->
+          <div class="JC-ChooseUs-card">
+            <div class="JC-ChooseUs-cardTop">
+              <div class="JC-ChooseUs-cardIcon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="JC-ChooseUs-svg"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              </div>
+              <h3 class="JC-ChooseUs-cardTitle">Affordable</h3>
+              <p class="JC-ChooseUs-cardDesc">Best prices with regular flash sales and member discounts.</p>
+            </div>
+            <div class="JC-ChooseUs-cardBox JC-ChooseUs-cardBox--affordable">
+              <div class="JC-CUW JC-CUW--browse">
+                <div class="JC-CUW-browseItem JC-CUW-browseItem--active">
+                  <span class="JC-CUW-browseIcon">🚀</span>
+                  <div class="JC-CUW-browseInfo">
+                    <span class="JC-CUW-browseName">Server Boost ×2</span>
+                    <span class="JC-CUW-browsePrice">$2.49</span>
+                  </div>
+                  <span class="JC-CUW-browseBtn JC-CUW-browseBtn--added">✓</span>
+                </div>
+                <div class="JC-CUW-browseItem">
+                  <span class="JC-CUW-browseIcon">🚀</span>
+                  <div class="JC-CUW-browseInfo">
+                    <span class="JC-CUW-browseName">Nitro Full (1M)</span>
+                    <span class="JC-CUW-browsePrice">$4.49</span>
+                  </div>
+                  <span class="JC-CUW-browseBtn">+</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Trusted -->
+          <div class="JC-ChooseUs-card">
+            <div class="JC-ChooseUs-cardTop">
+              <div class="JC-ChooseUs-cardIcon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="JC-ChooseUs-svg"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              </div>
+              <h3 class="JC-ChooseUs-cardTitle">Trusted</h3>
+              <p class="JC-ChooseUs-cardDesc">Thousands of verified reviews from real customers worldwide.</p>
+            </div>
+            <div class="JC-ChooseUs-cardBox JC-ChooseUs-cardBox--trusted">
+              <div class="JC-CUW-trustedPlain">
+                <div class="JC-CUW-trustedPlainCount">
+                  <span class="JC-CUW-trustedPlainNum">100+</span>
+                  <span class="JC-CUW-trustedPlainLabel">Verified Reviews</span>
+                </div>
+                <div class="JC-CUW-trustedPlainStars">★★★★★ <span>4.9</span></div>
+                <div class="JC-CUW-trustedPlainReview">
+                  <span class="JC-CUW-trustedPlainQuote">“Boosted in 2 minutes flat. Insane.”</span>
+                  <span class="JC-CUW-trustedPlainAuthor">— Alex</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Secure Payment -->
+          <div class="JC-ChooseUs-card">
+            <div class="JC-ChooseUs-cardTop">
+              <div class="JC-ChooseUs-cardIcon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="JC-ChooseUs-svg"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+              </div>
+              <h3 class="JC-ChooseUs-cardTitle">Secure Payment</h3>
+              <p class="JC-ChooseUs-cardDesc">Stripe and crypto checkout, your data is never stored.</p>
+            </div>
+            <div class="JC-ChooseUs-cardBox JC-ChooseUs-cardBox--secure">
+              <div class="JC-CUW JC-CUW--secure">
+                <div class="JC-CUW-secureCardRow">
+                  <span class="JC-CUW-secureCardNum">•••• •••• •••• 4242</span>
+                  <span class="JC-CUW-secureCardBrand">💳</span>
+                </div>
+                <div id="whySecureProgress" class="JC-CUW-secureProgress">
+                  <div id="whySecureBar" class="JC-CUW-secureProgressBar" style="width:35%"></div>
+                </div>
+                <div class="JC-CUW-secureLabel">
+                  <span id="whySecureDot" class="JC-CUW-secureDot JC-CUW-secureDot--spin"></span>
+                  <span id="whySecureText">Verifying checkout...</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Fast Delivery -->
+          <div class="JC-ChooseUs-card">
+            <div class="JC-ChooseUs-cardTop">
+              <div class="JC-ChooseUs-cardIcon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="JC-ChooseUs-svg"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+              </div>
+              <h3 class="JC-ChooseUs-cardTitle">Fast Delivery</h3>
+              <p class="JC-ChooseUs-cardDesc">Fast delivery so you get your order quickly, no long waits.</p>
+            </div>
+            <div class="JC-ChooseUs-cardBox JC-ChooseUs-cardBox--instant">
+              <div class="JC-CUW JC-CUW--instantTrack">
+                <div id="whyInstantSteps" class="JC-CUW-instantSteps">
+                  <div class="JC-CUW-instantStepItem JC-CUW-instantStepItem--done">
+                    <div class="JC-CUW-instantStepIcon">📋</div>
+                    <span class="JC-CUW-instantStepLabel">Ordered</span>
+                    <div class="JC-CUW-instantStepLine"></div>
+                  </div>
+                  <div class="JC-CUW-instantStepItem JC-CUW-instantStepItem--done JC-CUW-instantStepItem--current">
+                    <div class="JC-CUW-instantStepIcon">⚙️</div>
+                    <span class="JC-CUW-instantStepLabel">Processing</span>
+                    <div class="JC-CUW-instantStepLine"></div>
+                  </div>
+                  <div class="JC-CUW-instantStepItem">
+                    <div class="JC-CUW-instantStepIcon">🚀</div>
+                    <span class="JC-CUW-instantStepLabel">Delivering</span>
+                    <div class="JC-CUW-instantStepLine"></div>
+                  </div>
+                  <div class="JC-CUW-instantStepItem">
+                    <div class="JC-CUW-instantStepIcon">✅</div>
+                    <span class="JC-CUW-instantStepLabel">Done</span>
+                  </div>
+                </div>
+                <div class="JC-CUW-instantTime" style="color:var(--accent);">Avg. 45s Automated Delivery</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. Happy Clients -->
+          <div class="JC-ChooseUs-card">
+            <div class="JC-ChooseUs-cardTop">
+              <div class="JC-ChooseUs-cardIcon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="JC-ChooseUs-svg"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2"></path><line x1="9" y1="9" x2="9.01" y2="9"></line><line x1="15" y1="9" x2="15.01" y2="9"></line></svg>
+              </div>
+              <h3 class="JC-ChooseUs-cardTitle">Happy Clients</h3>
+              <p class="JC-ChooseUs-cardDesc">Real feedback, repeat buyers, and a 99.9% satisfaction rate.</p>
+            </div>
+            <div class="JC-ChooseUs-cardBox JC-ChooseUs-cardBox--happy">
+              <div class="JC-CUW JC-CUW--happyStrip">
+                <div class="JC-CUW-happyReviewRow">
+                  <div class="JC-CUW-happyAvatar" style="background:#5865f2">A</div>
+                  <div class="JC-CUW-happyReviewBody">
+                    <span class="JC-CUW-happyReviewName" style="color:#5865f2">alex</span>
+                    <span class="JC-CUW-happyReviewStars">★★★★★</span>
+                    <p class="JC-CUW-happyReviewText">Best service ever! Boosted in 2 min 🔥</p>
+                  </div>
+                </div>
+                <div class="JC-CUW-happyReviewRow JC-CUW-happyReviewRow--second">
+                  <div class="JC-CUW-happyAvatar" style="background:#57f287;color:#08060d;">S</div>
+                  <div class="JC-CUW-happyReviewBody">
+                    <span class="JC-CUW-happyReviewName" style="color:#57f287">sarah</span>
+                    <span class="JC-CUW-happyReviewStars">★★★★★</span>
+                    <p class="JC-CUW-happyReviewText">Super fast delivery, 10/10</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6. 24/7 Support -->
+          <div class="JC-ChooseUs-card">
+            <div class="JC-ChooseUs-cardTop">
+              <div class="JC-ChooseUs-cardIcon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="JC-ChooseUs-svg"><path d="M3 18v-6a9 9 0 0 1 18 0v6"></path><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path></svg>
+              </div>
+              <h3 class="JC-ChooseUs-cardTitle">24/7 Support</h3>
+              <p class="JC-ChooseUs-cardDesc">Real humans on Discord. Average reply under 5 minutes.</p>
+            </div>
+            <div class="JC-ChooseUs-cardBox JC-ChooseUs-cardBox--support">
+              <div class="JC-CUW JC-CUW--supportDiscord">
+                <div class="JC-CUW-supportChannel">
+                  <span class="JC-CUW-supportChannelHash">#</span>
+                  <span class="JC-CUW-supportChannelName">support</span>
+                </div>
+                <div class="JC-CUW-supportMessages">
+                  <div class="JC-CUW-supportDiscordMsg">
+                    <div class="JC-CUW-supportDiscordAvatar" style="background:#5865f2">K</div>
+                    <div class="JC-CUW-supportDiscordBody">
+                      <div class="JC-CUW-supportDiscordHeader"><span class="JC-CUW-supportDiscordName">kairo</span></div>
+                      <p class="JC-CUW-supportDiscordText">Hey, can I transfer boosts to my new server?</p>
+                    </div>
+                  </div>
+                  <div class="JC-CUW-supportDiscordMsg">
+                    <div class="JC-CUW-supportDiscordAvatar">
+                      <img src="assets/logo.png" alt="OrbitBoost" class="JC-CUW-supportDiscordAvatarImg" />
+                    </div>
+                    <div class="JC-CUW-supportDiscordBody">
+                      <div class="JC-CUW-supportDiscordHeader">
+                        <span class="JC-CUW-supportDiscordName">OrbitBoost</span>
+                        <span class="JC-CUW-supportDiscordBotTag">STAFF</span>
+                      </div>
+                      <p class="JC-CUW-supportDiscordText">Yep! Drop your new invite and we'll move them now ✅</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works (ProBoost 4-step interactive windows) -->
+    <section id="how-it-works" class="ob-section JC-HowItWorks">
+      <div class="ob-container">
+        <div class="ob-section-head">
+          <span class="ob-tag">How it works</span>
+          <h2 class="ob-title">Four steps, two minutes</h2>
+          <p class="ob-lead">From cart to delivery. Fast, and simple.</p>
+        </div>
+
+        <div class="JC-HIW-grid">
+          <!-- 01 Browse & add to cart -->
+          <div class="JC-HIW-card">
+            <div class="JC-HIW-cardTop">
+              <span class="JC-HIW-num">01</span>
+              <h3 class="JC-HIW-cardTitle">Browse &amp; add to cart</h3>
+              <p class="JC-HIW-cardDesc">Pick the products your server needs.</p>
+            </div>
+            <div class="JC-HIW-cardWindow">
+              <div class="JC-HIW-chrome"><span></span><span></span><span></span></div>
+              <div class="JC-HIW-winBody">
+                <div class="JC-HIW-win JC-HIW-win--browse">
+                  <div class="JC-HIW-browseItem JC-HIW-browseItem--active">
+                    <span class="JC-HIW-browseIcon">🚀</span>
+                    <div class="JC-HIW-browseInfo">
+                      <span class="JC-HIW-browseName">Server Boost ×2</span>
+                      <span class="JC-HIW-browsePrice">$2.49</span>
+                    </div>
+                    <span class="JC-HIW-browseBtn JC-HIW-browseBtn--added">✓</span>
+                  </div>
+                  <div class="JC-HIW-browseItem">
+                    <span class="JC-HIW-browseIcon">🚀</span>
+                    <div class="JC-HIW-browseInfo">
+                      <span class="JC-HIW-browseName">Nitro Full</span>
+                      <span class="JC-HIW-browsePrice">$4.49</span>
+                    </div>
+                    <span class="JC-HIW-browseBtn">+</span>
+                  </div>
+                  <div class="JC-HIW-browseItem">
+                    <span class="JC-HIW-browseIcon">🚀</span>
+                    <div class="JC-HIW-browseInfo">
+                      <span class="JC-HIW-browseName">Boost Panel</span>
+                      <span class="JC-HIW-browsePrice">$25.00</span>
+                    </div>
+                    <span class="JC-HIW-browseBtn">+</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 02 Fill in your details -->
+          <div class="JC-HIW-card">
+            <div class="JC-HIW-cardTop">
+              <span class="JC-HIW-num">02</span>
+              <h3 class="JC-HIW-cardTitle">Fill in your details</h3>
+              <p class="JC-HIW-cardDesc">Tell us where to deliver.</p>
+            </div>
+            <div class="JC-HIW-cardWindow">
+              <div class="JC-HIW-chrome"><span></span><span></span><span></span></div>
+              <div class="JC-HIW-winBody">
+                <div class="JC-HIW-win JC-HIW-win--details">
+                  <div class="JC-HIW-detailRow">
+                    <span class="JC-HIW-detailLabel">Discord Invite</span>
+                    <div id="hiwDetail1" class="JC-HIW-detailInput JC-HIW-detailInput--filled">discord.gg/orbit</div>
+                  </div>
+                  <div class="JC-HIW-detailRow">
+                    <span class="JC-HIW-detailLabel">Server ID</span>
+                    <div id="hiwDetail2" class="JC-HIW-detailInput">984120384712</div>
+                  </div>
+                  <div class="JC-HIW-detailRow">
+                    <span class="JC-HIW-detailLabel">Email</span>
+                    <div id="hiwDetail3" class="JC-HIW-detailInput">you@domain.com<span class="JC-HIW-detailCursor"></span></div>
+                  </div>
+                  <div class="JC-HIW-detailTotal">
+                    <span>Total</span>
+                    <span class="JC-HIW-detailTotalPrice">$9.99</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 03 Confirm & pay -->
+          <div class="JC-HIW-card">
+            <div class="JC-HIW-cardTop">
+              <span class="JC-HIW-num">03</span>
+              <h3 class="JC-HIW-cardTitle">Confirm &amp; pay</h3>
+              <p class="JC-HIW-cardDesc">Secure payment via Stripe or crypto.</p>
+            </div>
+            <div class="JC-HIW-cardWindow">
+              <div class="JC-HIW-chrome"><span></span><span></span><span></span></div>
+              <div class="JC-HIW-winBody">
+                <div class="JC-HIW-win JC-HIW-win--pay">
+                  <div class="JC-HIW-payCard">
+                    <span class="JC-HIW-payCardNum">•••• •••• •••• 4242</span>
+                    <span class="JC-HIW-payCardExp">12/27</span>
+                  </div>
+                  <div class="JC-HIW-payProgress">
+                    <div id="hiwPayBar" class="JC-HIW-payProgressBar" style="width:45%"></div>
+                  </div>
+                  <div class="JC-HIW-payLabel">
+                    <span id="hiwPayDot" class="JC-HIW-payDot JC-HIW-payDot--spin"></span>
+                    <span id="hiwPayText">Processing card...</span>
+                  </div>
+                  <div id="hiwPayBtn" class="JC-HIW-payBtn">Pay $9.99</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 04 Fast delivery -->
+          <div class="JC-HIW-card">
+            <div class="JC-HIW-cardTop">
+              <span class="JC-HIW-num">04</span>
+              <h3 class="JC-HIW-cardTitle">Fast delivery</h3>
+              <p class="JC-HIW-cardDesc">Order is processed quickly!</p>
+            </div>
+            <div class="JC-HIW-cardWindow">
+              <div class="JC-HIW-chrome"><span></span><span></span><span></span></div>
+              <div class="JC-HIW-winBody">
+                <div class="JC-HIW-win JC-HIW-win--deliveryChat">
+                  <div class="JC-HIW-deliveryChannel">
+                    <span class="JC-HIW-deliveryChannelHash">#</span>
+                    <span class="JC-HIW-deliveryChannelName">fast-delivery</span>
+                  </div>
+                  <div class="JC-HIW-deliveryMessages">
+                    <div class="JC-HIW-deliveryMsg">
+                      <div class="JC-HIW-deliveryAvatar JC-HIW-deliveryAvatar--bot">
+                        <img src="assets/logo.png" alt="OrbitBoost" class="JC-HIW-deliveryAvatarImg" />
+                      </div>
+                      <div class="JC-HIW-deliveryBody">
+                        <div class="JC-HIW-deliveryHeader">
+                          <span class="JC-HIW-deliveryName JC-HIW-deliveryName--bot">OrbitBot</span>
+                          <span class="JC-HIW-deliveryBotTag">APP</span>
+                        </div>
+                        <p>Boosting your server now...</p>
+                        <div class="JC-HIW-deliveryEmbed">
+                          <span class="JC-HIW-deliveryEmbedTitle">Order Delivered ✅</span>
+                          <span class="JC-HIW-deliveryEmbedDesc">14x Boosts applied in 42s</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="ob-section">
+      <div class="ob-container">
+        <div class="ob-section-head">
+          <span class="ob-tag">Reviews</span>
+          <h2 class="ob-title">Trusted by thousands</h2>
+        </div>
+
+        <div class="ob-reviews-grid">
+          <div class="ob-review">
+            <div class="ob-review-stars">★★★★★</div>
+            <blockquote>“Fast delivery and great support. My server hit Level 3 in under 2 minutes.”</blockquote>
+            <div class="ob-review-author"><span class="ob-review-avatar">A</span><span>Alex • Server Owner</span></div>
+          </div>
+          <div class="ob-review">
+            <div class="ob-review-stars">★★★★★</div>
+            <blockquote>“Best prices I've found. Nitro and boosts both work cleanly every single time.”</blockquote>
+            <div class="ob-review-author"><span class="ob-review-avatar">J</span><span>Jordan • Repeat Buyer</span></div>
+          </div>
+          <div class="ob-review">
+            <div class="ob-review-stars">★★★★★</div>
+            <blockquote>“Switched my store over to the OrbitBoost reseller panel—zero failed deliveries.”</blockquote>
+            <div class="ob-review-author"><span class="ob-review-avatar">L</span><span>Lia • Reseller</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support & FAQ -->
+    <section id="faq" class="ob-section">
+      <div class="ob-container">
+        <div class="ob-section-head">
+          <span class="ob-tag">FAQ</span>
+          <h2 class="ob-title">Got questions?</h2>
+        </div>
+
+        <div class="ob-faq-list">
+          <div class="ob-faq-item open">
+            <button type="button" class="ob-faq-q"><span>Can using this service get my server banned?</span><span>+</span></button>
+            <div class="ob-faq-a">No — not a single server has ever been banned through our service. We apply boosts using real accounts with active Nitro subscriptions, identical to organic Discord boosting. There are no bots or exploits that flag Discord's systems.</div>
+          </div>
+          <div class="ob-faq-item">
+            <button type="button" class="ob-faq-q"><span>What payment methods do you accept?</span><span>+</span></button>
+            <div class="ob-faq-a">We accept all major credit and debit cards (Visa, Mastercard, Amex, Discover) via Stripe, Apple Pay, Google Pay, Cash App, and select cryptocurrencies (Bitcoin, Litecoin). All payments are encrypted and your data is never stored.</div>
+          </div>
+          <div class="ob-faq-item">
+            <button type="button" class="ob-faq-q"><span>How long does delivery take?</span><span>+</span></button>
+            <div class="ob-faq-a">Under 5 minutes for the vast majority of orders. Our automated delivery system runs 24/7 and processes new orders immediately after payment confirmation.</div>
+          </div>
+          <div class="ob-faq-item">
+            <button type="button" class="ob-faq-q"><span>How do I receive my boosts after paying?</span><span>+</span></button>
+            <div class="ob-faq-a">Everything is fully automated — once your payment clears, our system joins your server via your invite link and applies the boosts in real time. For Nitro or Boost Panel plans, setup instructions are sent immediately via email or Discord ticket.</div>
+          </div>
+          <div class="ob-faq-item">
+            <button type="button" class="ob-faq-q"><span>Do I need to hand over my Discord login or password?</span><span>+</span></button>
+            <div class="ob-faq-a">Absolutely not. All we need is your server invite link. OrbitBoost will never ask for your Discord password, token, or 2FA code.</div>
+          </div>
+          <div class="ob-faq-item">
+            <button type="button" class="ob-faq-q"><span>Why are your prices so much cheaper than Discord?</span><span>+</span></button>
+            <div class="ob-faq-a">Discord charges $9.99/month per Nitro account (2 boosts each), meaning Level 3 directly costs $69.93/month. OrbitBoost operates at scale and sources accounts in bulk, bringing 14x Level 3 boosts down to $9.99/month.</div>
+          </div>
+          <div class="ob-faq-item">
+            <button type="button" class="ob-faq-q"><span>What's the difference between a 1 Month and a Lifetime plan?</span><span>+</span></button>
+            <div class="ob-faq-a">Every plan is a one-time purchase with no recurring subscription. A 1 Month plan keeps your server or panel active for 30 days, while Lifetime is a single payment with permanent access and ongoing replacement warranty.</div>
+          </div>
+          <div class="ob-faq-item">
+            <button type="button" class="ob-faq-q"><span>My order didn't arrive. What now?</span><span>+</span></button>
+            <div class="ob-faq-a">If your order hasn't arrived within a few minutes, open a support ticket in our Discord so our team can inspect and push it through immediately.</div>
+          </div>
+          <div class="ob-faq-item">
+            <button type="button" class="ob-faq-q"><span>What's your refund policy?</span><span>+</span></button>
+            <div class="ob-faq-a">Every order is backed by a full replacement warranty if any boost drops during your plan. Refunds are issued if an order cannot be fulfilled within 24 hours or if there is an unresolvable issue with the product.</div>
+          </div>
+          <div class="ob-faq-item">
+            <button type="button" class="ob-faq-q"><span>How do I contact support?</span><span>+</span></button>
+            <div class="ob-faq-a">Join our Discord and open a ticket in #support — real humans are online 24/7 with an average reply time under 5 minutes.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support (ProBoost Help that actually shows up) -->
+    <section id="support" class="ob-section JC-Support">
+      <div class="ob-container">
+        <div class="ob-section-head">
+          <span class="ob-tag">Support</span>
+          <h2 class="ob-title">Help that actually shows up</h2>
+          <p class="ob-lead">Real humans on Discord. No bots, no runaround.</p>
+        </div>
+
+        <div class="JC-Support-grid">
+          <div class="JC-Support-left">
+            <div class="JC-Support-stats">
+              <div class="JC-Support-stat">
+                <span class="JC-Support-statNum">&lt; 5 min</span>
+                <span class="JC-Support-statLabel">Avg. response</span>
+              </div>
+              <div class="JC-Support-stat">
+                <span class="JC-Support-statNum">24/7</span>
+                <span class="JC-Support-statLabel">Availability</span>
+              </div>
+              <div class="JC-Support-stat">
+                <span class="JC-Support-statNum">100%</span>
+                <span class="JC-Support-statLabel">Support</span>
+              </div>
+            </div>
+
+            <ul class="JC-Support-list">
+              <li>Discord ticket system</li>
+              <li>Order help, refunds &amp; custom requests</li>
+              <li>Priority support for repeat customers</li>
+            </ul>
+
+            <a href="https://discord.gg/2ftGbFVgag" target="_blank" rel="noopener noreferrer" class="JC-Support-cta">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+              <span>Open a ticket</span>
+            </a>
+          </div>
+
+          <div class="JC-Support-right">
+            <div class="JC-Support-chat">
+              <div class="JC-Support-chatHeader">
+                <div class="JC-Support-chatDots"><span></span><span></span><span></span></div>
+                <span class="JC-Support-chatTitle"># support-ticket</span>
+              </div>
+              <div class="JC-Support-chatBody">
+                <div class="JC-Support-msg" style="animation-delay:0.15s">
+                  <img src="assets/logo.png" alt="OrbitBoost Support" class="JC-Support-msgAvatar" />
+                  <div class="JC-Support-msgContent">
+                    <span class="JC-Support-msgName">OrbitBoost Support</span>
+                    <p>Hey! How can we help you today?</p>
+                  </div>
+                </div>
+                <div class="JC-Support-msg" style="animation-delay:0.55s">
+                  <div class="JC-Support-msgAvatarUser">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                  </div>
+                  <div class="JC-Support-msgContent">
+                    <span class="JC-Support-msgName">Customer</span>
+                    <p>My order #1024 hasn't arrived yet.</p>
+                  </div>
+                </div>
+                <div class="JC-Support-msg" style="animation-delay:0.95s">
+                  <img src="assets/logo.png" alt="OrbitBoost Support" class="JC-Support-msgAvatar" />
+                  <div class="JC-Support-msgContent">
+                    <span class="JC-Support-msgName">OrbitBoost Support</span>
+                    <p>Checking now, delivered! Check your server. ✅</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="ob-footer">
+    <div class="ob-container">
+      <div class="ob-footer-top">
+        <a href="#top" class="ob-brand">
+          <img src="assets/logo.png" alt="OrbitBoost" />
+          <span>Orbit<em>Boost</em></span>
+        </a>
+        <div class="ob-footer-links">
+          <a href="#products">Products</a>
+          <a href="#calculator">Calculator</a>
+          <a href="#reseller">Boost Panel</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="privacy.html">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="ob-footer-bottom">
+        <span>© 2026 OrbitBoost. All rights reserved.</span>
+        <span>OrbitBoost is not affiliated with Discord Inc.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-out Cart Drawer -->
+  <div id="cartBackdrop" class="ob-drawer-backdrop" aria-hidden="true">
+    <div class="ob-drawer">
+      <div class="ob-drawer-head">
+        <h3 style="margin:0;font-family:var(--font-display);">Your OrbitBoost Cart</h3>
+        <button id="closeCartBtn" type="button" class="ob-filter-btn" style="padding:0.35rem 0.75rem;">✕</button>
+      </div>
+      <div id="cartItems" class="ob-drawer-items"></div>
+      <form id="checkoutForm" style="border-top:1px solid var(--border-subtle);padding-top:1rem;">
+        <div style="display:flex;justify-content:space-between;font-weight:700;font-size:1.1rem;margin-bottom:0.85rem;">
+          <span>Total</span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+        <input id="checkoutInvite" class="ob-input" type="text" placeholder="Discord Invite Link or Tag (e.g. discord.gg/abc)" required />
+        <input id="checkoutEmail" class="ob-input" type="email" placeholder="Receipt Email" required />
+        <button type="submit" class="ob-btn-primary" style="width:100%;justify-content:center;">Complete Checkout</button>
+        <p id="checkoutStatus" style="display:none;color:var(--success);font-size:0.88rem;margin:0.75rem 0 0;text-align:center;"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
